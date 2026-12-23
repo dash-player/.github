@@ -130,6 +130,16 @@ Dash Player is running on **Downtown Roleplay**.
 
 <div align="center">
 
+### Stack
+
+<img src="https://raw.githubusercontent.com/dash-player/.github/main/profile/assets/stack.svg" alt="Stack: React, JavaScript, Node.js, Express, MySQL, SQL, FiveM, RedM, Discord" width="100%" />
+
+</div>
+
+---
+
+<div align="center">
+
 **Quer o Dash no seu servidor? · Want Dash on your server?**
 
 [Showroom](https://www.dashplayer.com.br/showroom.html) · [Discord](https://discord.gg/sYYvepRGTm) · [Instagram](https://www.instagram.com/adashplayer_)
