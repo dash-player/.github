@@ -7,7 +7,8 @@
 # Dash Player
 
 **O painel que pertence ao player.**<br/>
-Dados, progresso e identidade do jogador em um único lugar, para servidores FiveM e RedM.
+Dados, progresso e identidade do jogador em um único lugar, para servidores FiveM e RedM.<br/>
+<i>The panel that belongs to the player. Player data, progress and identity in one place, for FiveM and RedM servers.</i>
 
 <br/>
 
@@ -18,6 +19,10 @@ Dados, progresso e identidade do jogador em um único lugar, para servidores Fiv
 </div>
 
 ---
+
+<details open>
+<summary><b>🇧🇷 Português</b></summary>
+<br/>
 
 ## O que é o Dash Player
 
@@ -66,12 +71,67 @@ Há planos para servidores que estão começando e para operações grandes, com
 
 O Dash Player está em uso no **Downtown Roleplay**.
 
+</details>
+
+<details>
+<summary><b>🇺🇸 English</b></summary>
+<br/>
+
+## What is Dash Player
+
+A platform that brings the whole player experience together. Instead of scattered menus and hard-to-remember commands, the player opens **one panel** and follows everything they have built.
+
+Dash connects directly to the SQL database the server already uses and shows data in real time.
+
+## What the player sees
+
+- **Progression:** level, XP, rank, reputation, achievements and hours played
+- **Assets:** coins, inventory, vehicles, horses, houses and companies
+- **Groups:** factions, groups and companies, with status, roles and performance
+- **VIP:** current plan, time left and unlocked perks
+- **Profile:** control over what is public or private
+- **Your own layout:** players pick widgets and drag blocks around
+
+Works on desktop, tablet and phone.
+
+## For server owners
+
+| Area | What Dash offers |
+|---|---|
+| **Control** | Admin panel, role-based permissions and modules you can toggle without restarting the server |
+| **Discord** | Real-time logs through webhooks, with one channel for each type of event |
+| **Monetization** | VIP plans, a store inside the panel and perks applied automatically |
+| **Retention** | Visible progress for players and fewer support tickets |
+| **Security** | Server-side validation, admin action auditing and expiring sessions |
+| **Identity** | Colors, logo and theme that match your server |
+
+## Technical
+
+| | |
+|---|---|
+| **Games** | FiveM and RedM |
+| **Framework** | Independent (ESX, QBCore and others) |
+| **Database** | Direct SQL (MySQL / MariaDB), adaptable to the server's structure |
+| **Loading** | ~120 ms |
+| **CPU usage** | 0.02 ms |
+| **Architecture** | Modular: add, remove or evolve modules |
+
+## Plans
+
+There are plans for servers that are just starting and for large operations, with a **lifetime access** option and updates included. Talk to the team on Discord for details.
+
+## In use
+
+Dash Player is running on **Downtown Roleplay**.
+
+</details>
+
 ---
 
 <div align="center">
 
-**Quer o Dash no seu servidor?**
+**Quer o Dash no seu servidor? · Want Dash on your server?**
 
-[Explore o showroom](https://www.dashplayer.com.br/showroom.html) · [Fale no Discord](https://discord.gg/sYYvepRGTm) · [Instagram](https://www.instagram.com/adashplayer_)
+[Showroom](https://www.dashplayer.com.br/showroom.html) · [Discord](https://discord.gg/sYYvepRGTm) · [Instagram](https://www.instagram.com/adashplayer_)
 
 </div>
