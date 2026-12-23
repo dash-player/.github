@@ -142,6 +142,9 @@ Dash Player is running on **Downtown Roleplay**.
 
 **Quer o Dash no seu servidor? · Want Dash on your server?**
 
-[Showroom](https://www.dashplayer.com.br/showroom.html) · [Discord](https://discord.gg/sYYvepRGTm) · [Instagram](https://www.instagram.com/adashplayer_)
+<a href="https://www.dashplayer.com.br/showroom.html"><img src="https://img.shields.io/badge/Showroom-0D1120?style=for-the-badge&logo=fivem&logoColor=E5E7EB" alt="Showroom" /></a>
+<a href="https://discord.gg/sYYvepRGTm"><img src="https://img.shields.io/badge/Discord-0D1120?style=for-the-badge&logo=discord&logoColor=E5E7EB" alt="Discord" /></a>
+<a href="https://www.instagram.com/adashplayer_"><img src="https://img.shields.io/badge/Instagram-0D1120?style=for-the-badge&logo=instagram&logoColor=E5E7EB" alt="Instagram" /></a>
+<img src="https://komarev.com/ghpvc/?username=dash-player&color=0D1120&style=for-the-badge&label=VISITAS" alt="Visitas" />
 
 </div>
