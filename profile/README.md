@@ -7,14 +7,13 @@
 # Dash Player
 
 **The panel that belongs to the player.**<br/>
-Player data, progress and identity in one place, for FiveM and RedM servers.<br/>
-<i>O painel que pertence ao player. Dados, progresso e identidade do jogador em um único lugar, para servidores FiveM e RedM.</i>
+Player data, progress and identity in one place, for FiveM and RedM servers.
 
 <br/>
 
-[![Site](https://img.shields.io/badge/Site-dashplayer.com.br-30BACC?style=for-the-badge)](https://www.dashplayer.com.br)
-[![Showroom](https://img.shields.io/badge/Showroom-see%20the%20panel-8B5CF6?style=for-the-badge)](https://www.dashplayer.com.br/showroom.html)
-[![Discord](https://img.shields.io/badge/Discord-talk%20to%20the%20team-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/sYYvepRGTm)
+<a href="https://www.dashplayer.com.br"><img src="https://raw.githubusercontent.com/dash-player/.github/main/profile/assets/btn-website.svg" alt="Website" height="44" /></a>
+<a href="https://www.dashplayer.com.br/showroom.html"><img src="https://raw.githubusercontent.com/dash-player/.github/main/profile/assets/btn-showroom.svg" alt="Live Showroom" height="44" /></a>
+<a href="https://discord.gg/sYYvepRGTm"><img src="https://raw.githubusercontent.com/dash-player/.github/main/profile/assets/btn-discord.svg" alt="Join Discord" height="44" /></a>
 
 </div>
 
@@ -140,11 +139,14 @@ O Dash Player está em uso no **Downtown Roleplay**.
 
 <div align="center">
 
-**Want Dash on your server? · Quer o Dash no seu servidor?**
+**Want Dash on your server?**
 
-<a href="https://www.dashplayer.com.br/showroom.html"><img src="https://img.shields.io/badge/Showroom-0D1120?style=for-the-badge&logo=fivem&logoColor=E5E7EB" alt="Showroom" /></a>
-<a href="https://discord.gg/sYYvepRGTm"><img src="https://img.shields.io/badge/Discord-0D1120?style=for-the-badge&logo=discord&logoColor=E5E7EB" alt="Discord" /></a>
-<a href="https://www.instagram.com/adashplayer_"><img src="https://img.shields.io/badge/Instagram-0D1120?style=for-the-badge&logo=instagram&logoColor=E5E7EB" alt="Instagram" /></a>
+<a href="https://www.dashplayer.com.br/showroom.html"><img src="https://raw.githubusercontent.com/dash-player/.github/main/profile/assets/btn-showroom.svg" alt="Live Showroom" height="44" /></a>
+<a href="https://discord.gg/sYYvepRGTm"><img src="https://raw.githubusercontent.com/dash-player/.github/main/profile/assets/btn-discord.svg" alt="Join Discord" height="44" /></a>
+<a href="https://www.instagram.com/adashplayer_"><img src="https://raw.githubusercontent.com/dash-player/.github/main/profile/assets/btn-instagram.svg" alt="Instagram" height="44" /></a>
+
+<br/>
+
 <img src="https://komarev.com/ghpvc/?username=dash-player&color=0D1120&style=for-the-badge&label=VISITS" alt="Visits" />
 
 </div>
